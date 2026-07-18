@@ -6,7 +6,11 @@
 
 This contains everything you need to run your app locally.
 
-View your app in AI Studio: https://ai.studio/apps/bc761972-4612-4a4d-9d90-57691d4cb0af
+View your app in AI Studio: ## 🚀 Live Enterprise Application
+You can interact with the production-ready application directly via the link below. Visitors have execution permissions to test the tool, but the source core architecture remains write-protected:
+
+- **🌐 Live Web App:** [https://ai.studio/apps/bc761972-4612-4a4d-9d90-57691d4cb0af]
+
 
 ## Run Locally
 
