@@ -1,0 +1,8 @@
+{
+  "name": "EduScholar Pro",
+  "description": "An enterprise-grade AI Product Architect and Academic Strategist helping students achieve elite academic outcomes, procedural clarity, and professional readiness.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

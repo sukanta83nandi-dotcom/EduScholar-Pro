@@ -1,0 +1,269 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom visual polish */
+body {
+  background-color: #f8fafc;
+  color: #0f172a;
+  font-family: var(--font-sans);
+}
+
+.markdown-body h1 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.75rem;
+  color: #0f172a;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 0.5rem;
+}
+
+.markdown-body h2 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.35rem;
+  color: #1e293b;
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.markdown-body h3 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 1.1rem;
+  color: #334155;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.markdown-body p {
+  margin-bottom: 1rem;
+  line-height: 1.625;
+  color: #334155;
+}
+
+.markdown-body ul, .markdown-body ol {
+  margin-left: 1.5rem;
+  margin-bottom: 1rem;
+  list-style-type: disc;
+}
+
+.markdown-body ol {
+  list-style-type: decimal;
+}
+
+.markdown-body li {
+  margin-bottom: 0.5rem;
+  color: #334155;
+}
+
+.markdown-body table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.markdown-body th {
+  background-color: #f1f5f9;
+  font-weight: 600;
+  border: 1px solid #e2e8f0;
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+
+.markdown-body td {
+  border: 1px solid #e2e8f0;
+  padding: 0.5rem 0.75rem;
+}
+
+.markdown-body code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  background-color: #f1f5f9;
+  padding: 0.125rem 0.25rem;
+  border-radius: 0.25rem;
+  color: #0f172a;
+}
+
+.markdown-body pre {
+  background-color: #0f172a;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.markdown-body pre code {
+  background-color: transparent;
+  padding: 0;
+  color: #f8fafc;
+}
+
+.markdown-body blockquote {
+  border-left: 4px solid #cbd5e1;
+  padding-left: 1rem;
+  color: #475569;
+  font-style: italic;
+  margin: 1rem 0;
+}
+
+/* ==========================================
+   Dark Mode Theme System (Enterprise Grade)
+   ========================================== */
+
+/* Dark Mode Core Theme Elements */
+.dark body {
+  background-color: #0b0f19;
+  color: #f1f5f9;
+}
+
+/* Override standard utility backgrounds and borders */
+.dark .bg-white {
+  background-color: #111827 !important; /* Slate-900 */
+}
+
+.dark .border-slate-200 {
+  border-color: #1f2937 !important; /* Slate-800 */
+}
+
+.dark .border-slate-100 {
+  border-color: #1f2937 !important; /* Slate-800 */
+}
+
+.dark .text-slate-900 {
+  color: #f9fafb !important; /* White / Slate-50 */
+}
+
+.dark .text-slate-800 {
+  color: #f3f4f6 !important; /* Slate-100 */
+}
+
+.dark .text-slate-700 {
+  color: #e5e7eb !important; /* Slate-200 */
+}
+
+.dark .text-slate-600 {
+  color: #d1d5db !important; /* Slate-300 */
+}
+
+.dark .text-slate-500 {
+  color: #9ca3af !important; /* Slate-400 */
+}
+
+.dark .bg-slate-50 {
+  background-color: #0d1527 !important; /* Deeper cosmic blue / slate */
+}
+
+.dark .bg-slate-100 {
+  background-color: #1f2937 !important; /* Slate-800 */
+}
+
+.dark .hover\:bg-slate-50:hover {
+  background-color: #1f2937 !important;
+}
+
+.dark .hover\:bg-slate-100:hover {
+  background-color: #374151 !important;
+}
+
+/* Ensure inputs, textareas, and other interactives look brilliant */
+.dark input[type="text"],
+.dark textarea {
+  background-color: #070a13 !important;
+  border-color: #1f2937 !important;
+  color: #f3f4f6 !important;
+}
+
+.dark input[type="text"]:focus,
+.dark textarea:focus {
+  border-color: #6366f1 !important; /* Indigo-500 */
+  background-color: #0b0f19 !important;
+}
+
+/* Interactive list & elements styling */
+.dark .border-indigo-100 {
+  border-color: #312e81 !important;
+}
+
+.dark .bg-indigo-50\/25 {
+  background-color: rgba(49, 46, 129, 0.2) !important;
+}
+
+.dark .text-indigo-950 {
+  color: #e0e7ff !important;
+}
+
+.dark .bg-indigo-100\/60 {
+  background-color: rgba(67, 56, 202, 0.3) !important;
+}
+
+.dark .text-indigo-600 {
+  color: #818cf8 !important;
+}
+
+.dark .bg-indigo-50 {
+  background-color: #1e1b4b !important;
+}
+
+.dark .border-indigo-200 {
+  border-color: #4338ca !important;
+}
+
+/* Active tab coloring */
+.dark .bg-indigo-600 {
+  background-color: #4f46e5 !important;
+}
+
+/* Secondary list history item select state */
+.dark .bg-indigo-50\/80 {
+  background-color: rgba(79, 70, 229, 0.15) !important;
+}
+
+/* Markdown overrides in Dark Mode */
+.dark .markdown-body h1 {
+  color: #f8fafc !important;
+  border-bottom-color: #1e293b !important;
+}
+
+.dark .markdown-body h2 {
+  color: #e2e8f0 !important;
+}
+
+.dark .markdown-body h3 {
+  color: #cbd5e1 !important;
+}
+
+.dark .markdown-body p,
+.dark .markdown-body li {
+  color: #cbd5e1 !important;
+}
+
+.dark .markdown-body code {
+  background-color: #1f2937 !important;
+  color: #f8fafc !important;
+}
+
+.dark .markdown-body th {
+  background-color: #1e293b !important;
+  border-color: #374151 !important;
+  color: #f1f5f9 !important;
+}
+
+.dark .markdown-body td {
+  border-color: #374151 !important;
+  color: #cbd5e1 !important;
+}
+
+.dark .markdown-body blockquote {
+  border-left-color: #4b5563 !important;
+  color: #9ca3af !important;
+}
